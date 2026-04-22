@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/analysis/page": "app/analysis/page.js",
+  "/api/codeforces/route": "app/api/codeforces/route.js",
+  "/api/contests/route": "app/api/contests/route.js",
+  "/contests/page": "app/contests/page.js",
+  "/page": "app/page.js"
+}
